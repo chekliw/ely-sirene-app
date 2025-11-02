@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Builds / caches
+dist/
+.vite/
+
+# Configs locaux
+.env
+backend/setenv.sh
+
+# Données locales
+backend/data/**
+!backend/data/.gitkeep
+
+# Mac / backups
+.DS_Store
+*backup*.js
+*backup*.jsx
+*.hup
